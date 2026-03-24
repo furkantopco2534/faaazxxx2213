@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Futbol Oyunu</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('arka-plan.jpg'); /* BURAYA RESİM */
+            background-size: cover; /* ekranı kaplar */
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.6); /* yazılar daha okunur */
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 50px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color: limegreen;
+            color: white;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>⚽ Futbol Oyunu</h1>
+    <p>Oyuna başlamak için tıkla</p>
+    <button onclick="alert('Oyun yakında eklenecek!')">Başla</button>
+</div>
+
+</body>
+</html>
